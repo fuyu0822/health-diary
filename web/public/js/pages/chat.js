@@ -1,4 +1,4 @@
-// 问身体：把最近的手环数据和补充记录塞给 AI，多轮对话。
+﻿// 问身体：把最近的手环数据和补充记录塞给 AI，多轮对话。
 
 import * as S from '../store.js';
 import * as H from '../health.js';
@@ -40,7 +40,7 @@ function draw(root) {
         ${SUGGEST.map((q) => `<button class="btn outline" data-act="ask" data-q="${esc(q)}">${q}</button>`).join('')}
       </div>
       <div class="composer">
-        <input class="input grow" id="c-input" type="text" placeholder="比如：我昨晚睡得怎么样" value="${esc(keep)}">
+        <input class="input grow" id="c-input" type="text" placeholder="想问什么，直接说" value="${esc(keep)}">
         <button class="btn" data-act="send" ${busy ? 'disabled' : ''}>发送</button>
       </div>
     </div>`;
