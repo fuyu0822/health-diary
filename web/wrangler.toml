@@ -1,0 +1,18 @@
+name = "health-diary"
+main = "src/worker.js"
+compatibility_date = "2024-09-01"
+
+# 绑到自己的域名上。workers.dev 在国内解析被污染，走不通，
+# 自定义域名走 Cloudflare 自己的 DNS，稳。
+[[routes]]
+pattern = "health.fuyusama.top"
+custom_domain = true
+
+# 静态前端和 /api 代理一起部署在同一个域名下
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# 前端和 Worker 分开部署时才需要填，例如 "https://你的前端域名"
+# [vars]
+# ALLOWED_ORIGIN = ""

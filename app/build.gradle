@@ -1,0 +1,61 @@
+apply plugin: 'com.android.application'
+
+// AI 接口的密钥放在 local.properties（不进版本库），源码里不留任何 key。
+def localProps = new Properties()
+def localFile = rootProject.file('local.properties')
+if (localFile.exists()) {
+    localProps.load(new FileInputStream(localFile))
+}
+
+android {
+    compileSdk 32
+
+    defaultConfig {
+        applicationId "com.luoluo.health"
+        minSdk 26
+        targetSdk 32
+        versionCode 1
+        versionName "1.0"
+
+        buildConfigField "String", "AI_ENDPOINT",
+                "\"${localProps['aiEndpoint'] ?: 'https://api.dzzi.ai/v1/chat/completions'}\""
+        buildConfigField "String", "AI_KEY", "\"${localProps['aiKey'] ?: ''}\""
+        buildConfigField "String", "AI_MODEL",
+                "\"${localProps['aiModel'] ?: '[按次]gemini-3.8-flash'}\""
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    sourceSets {
+        main {
+            java.srcDirs = ['src/main/java', '../core']
+        }
+    }
+
+    lintOptions {
+        abortOnError false
+    }
+}
+
+dependencies {
+    // 界面用 AndroidX + Material：底部导航、卡片、输入框这些组件自己写代价太高，
+    // 版本都卡在 compileSdk 32 能用的范围内，不升级 SDK。
+    implementation 'androidx.appcompat:appcompat:1.4.2'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.recyclerview:recyclerview:1.2.1'
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+    implementation 'com.google.android.material:material:1.6.1'
+}

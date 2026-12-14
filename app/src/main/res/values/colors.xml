@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ========== 通用 ========== -->
+    <!-- 强调色上的文字：强调色都是浅色，压深字最清楚 -->
+    <color name="on_accent">#10140C</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="sun_gold">#FFC570</color>
+    <!-- 桌面图标那一颗日出：比 sun_gold 深一点，压在深底上才亮得稳 -->
+    <color name="icon_gold">#F9AB24</color>
+    <color name="icon_night">#00090B</color>
+
+    <!-- ========== 1 青柠 ========== -->
+    <color name="bg_lime_l">#CBE39A</color>
+    <color name="surface_lime_l">#F7FBEE</color>
+    <color name="variant_lime_l">#E4F0C6</color>
+    <color name="ink_lime_l">#10140C</color>
+    <color name="sub_lime_l">#55624B</color>
+    <color name="line_lime_l">#D2E2B0</color>
+    <color name="accent_lime">#B9E26B</color>
+    <color name="accent_text_lime_l">#587F0F</color>
+    <color name="container_lime_l">#E2F0BF</color>
+
+    <color name="bg_lime_d">#161C0E</color>
+    <color name="surface_lime_d">#1F2615</color>
+    <color name="variant_lime_d">#2A3320</color>
+    <color name="ink_lime_d">#F1F7E6</color>
+    <color name="sub_lime_d">#A9B79B</color>
+    <color name="line_lime_d">#333D27</color>
+    <color name="accent_text_lime_d">#B9E26B</color>
+    <color name="container_lime_d">#2B3A1A</color>
+
+    <!-- ========== 2 海盐蓝 ========== -->
+    <color name="bg_sky_l">#C9DFF6</color>
+    <color name="surface_sky_l">#F6FAFE</color>
+    <color name="variant_sky_l">#DCE9F8</color>
+    <color name="ink_sky_l">#0D1520</color>
+    <color name="sub_sky_l">#526274</color>
+    <color name="line_sky_l">#C5D8EE</color>
+    <color name="accent_sky">#8EC5F5</color>
+    <color name="accent_text_sky_l">#2B6CB0</color>
+    <color name="container_sky_l">#D8E9FA</color>
+
+    <color name="bg_sky_d">#0E1620</color>
+    <color name="surface_sky_d">#17222F</color>
+    <color name="variant_sky_d">#202D3D</color>
+    <color name="ink_sky_d">#EAF3FB</color>
+    <color name="sub_sky_d">#9FB3C8</color>
+    <color name="line_sky_d">#2A3A4D</color>
+    <color name="accent_text_sky_d">#8EC5F5</color>
+    <color name="container_sky_d">#1E3350</color>
+
+    <!-- ========== 3 蜜桃 ========== -->
+    <color name="bg_peach_l">#FAD6CC</color>
+    <color name="surface_peach_l">#FFF8F5</color>
+    <color name="variant_peach_l">#FBE4DD</color>
+    <color name="ink_peach_l">#21130F</color>
+    <color name="sub_peach_l">#6B534C</color>
+    <color name="line_peach_l">#F2CFC5</color>
+    <color name="accent_peach">#FFB59E</color>
+    <color name="accent_text_peach_l">#BC5136</color>
+    <color name="container_peach_l">#FCE2DA</color>
+
+    <color name="bg_peach_d">#20140F</color>
+    <color name="surface_peach_d">#2B1C16</color>
+    <color name="variant_peach_d">#37241D</color>
+    <color name="ink_peach_d">#FDF0EB</color>
+    <color name="sub_peach_d">#C7AAA0</color>
+    <color name="line_peach_d">#4A3028</color>
+    <color name="accent_text_peach_d">#FFB59E</color>
+    <color name="container_peach_d">#4A2A20</color>
+
+    <!-- ========== 4 燕麦 ========== -->
+    <color name="bg_oat_l">#E6DCC8</color>
+    <color name="surface_oat_l">#FCF9F3</color>
+    <color name="variant_oat_l">#EFE7D8</color>
+    <color name="ink_oat_l">#1D1913</color>
+    <color name="sub_oat_l">#665E50</color>
+    <color name="line_oat_l">#DDD2BC</color>
+    <color name="accent_oat">#E3C489</color>
+    <color name="accent_text_oat_l">#86661F</color>
+    <color name="container_oat_l">#F0E4CB</color>
+
+    <color name="bg_oat_d">#1B1811</color>
+    <color name="surface_oat_d">#262219</color>
+    <color name="variant_oat_d">#322D22</color>
+    <color name="ink_oat_d">#F7F1E6</color>
+    <color name="sub_oat_d">#B9AE9A</color>
+    <color name="line_oat_d">#3F382B</color>
+    <color name="accent_text_oat_d">#E3C489</color>
+    <color name="container_oat_d">#3D3524</color>
+
+    <!-- ========== 5 薄荷 ========== -->
+    <color name="bg_mint_l">#C3EADB</color>
+    <color name="surface_mint_l">#F5FCF9</color>
+    <color name="variant_mint_l">#DAF1E8</color>
+    <color name="ink_mint_l">#0B1F19</color>
+    <color name="sub_mint_l">#4B675E</color>
+    <color name="line_mint_l">#BDE2D3</color>
+    <color name="accent_mint">#7ED9B8</color>
+    <color name="accent_text_mint_l">#0D8A66</color>
+    <color name="container_mint_l">#D3F0E4</color>
+
+    <color name="bg_mint_d">#0C1A15</color>
+    <color name="surface_mint_d">#14241E</color>
+    <color name="variant_mint_d">#1C3028</color>
+    <color name="ink_mint_d">#EAF7F2</color>
+    <color name="sub_mint_d">#9DBDB1</color>
+    <color name="line_mint_d">#274036</color>
+    <color name="accent_text_mint_d">#7ED9B8</color>
+    <color name="container_mint_d">#1C3A30</color>
+
+    <!-- ========== 6 丁香 ========== -->
+    <color name="bg_lilac_l">#D9D1F4</color>
+    <color name="surface_lilac_l">#F8F6FE</color>
+    <color name="variant_lilac_l">#E6E0F8</color>
+    <color name="ink_lilac_l">#16122A</color>
+    <color name="sub_lilac_l">#5A5472</color>
+    <color name="line_lilac_l">#CDC5EC</color>
+    <color name="accent_lilac">#B4A4F0</color>
+    <color name="accent_text_lilac_l">#5540BE</color>
+    <color name="container_lilac_l">#E2DBF9</color>
+
+    <color name="bg_lilac_d">#15121F</color>
+    <color name="surface_lilac_d">#1E1A2B</color>
+    <color name="variant_lilac_d">#282336</color>
+    <color name="ink_lilac_d">#F1EEFA</color>
+    <color name="sub_lilac_d">#A9A3C2</color>
+    <color name="line_lilac_d">#35304A</color>
+    <color name="accent_text_lilac_d">#B4A4F0</color>
+    <color name="container_lilac_d">#2E2848</color>
+
+    <!-- ========== 状态色 ========== -->
+    <color name="good_l">#15803D</color>
+    <color name="good_container_l">#DDF3E4</color>
+    <color name="warn_l">#B45309</color>
+    <color name="warn_container_l">#FDEFD9</color>
+    <color name="danger_l">#B3261E</color>
+    <color name="danger_container_l">#FBE9E7</color>
+
+    <color name="good_d">#6EE7A0</color>
+    <color name="good_container_d">#1E4A35</color>
+    <color name="warn_d">#FCD34D</color>
+    <color name="warn_container_d">#4A3A1E</color>
+    <color name="danger_d">#FCA5A5</color>
+    <color name="danger_container_d">#4A2220</color>
+
+    <!-- 睡眠分期条 -->
+    <color name="stage_deep">#6C9BFF</color>
+    <color name="stage_light">#A5C2FF</color>
+    <color name="stage_rem">#CBDCFF</color>
+    <color name="stage_awake">#94A3B8</color>
+</resources>

@@ -1,0 +1,16 @@
+{
+  "name": "身体小记",
+  "short_name": "身体小记",
+  "description": "照着你手环的数据说话的身体小记",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#CBE39A",
+  "theme_color": "#CBE39A",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

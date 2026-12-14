@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">身体小记</string>
+
+    <!-- 底部导航 -->
+    <string name="nav_home">今天</string>
+    <string name="nav_chat">问身体</string>
+    <string name="nav_settings">设置</string>
+
+    <!-- 首页 -->
+    <string name="home_title">身体小记</string>
+    <string name="home_brief_title">今天的简报</string>
+    <string name="home_brief_loading">正在为你写今天的简报…</string>
+    <string name="home_brief_empty">简报还没写好，下拉刷新一下。</string>
+    <string name="home_sleep_title">昨晚睡眠</string>
+    <string name="home_steps_title">步数</string>
+    <string name="home_hr_title">心率</string>
+    <string name="home_spo2_title">血氧</string>
+    <string name="home_stress_title">压力</string>
+    <string name="home_unit_hour">小时</string>
+    <string name="home_unit_min">分</string>
+    <string name="home_unit_step">步</string>
+    <string name="home_unit_km">公里</string>
+    <string name="home_unit_bpm">次/分</string>
+    <string name="home_unit_percent">%</string>
+    <string name="home_unit_score">分</string>
+    <string name="home_stage_deep">深睡</string>
+    <string name="home_stage_light">浅睡</string>
+    <string name="home_stage_rem">快速眼动</string>
+    <string name="home_stage_awake">清醒</string>
+    <string name="home_login_title">还没连上手环</string>
+    <string name="home_login_desc">登录小米账号后，这里会显示你的睡眠、步数和心率。</string>
+    <string name="home_login_action">登录小米账号</string>
+    <string name="home_error_title">这次没连上</string>
+    <string name="home_retry">再试一次</string>
+    <string name="home_no_data">这两天的数据还没传上来</string>
+    <string name="home_no_sleep">这两天的睡眠还没传上来</string>
+    <string name="home_no_steps">这两天还没记录步数</string>
+    <string name="home_no_hr">这两天还没测心率</string>
+    <string name="home_no_spo2">这两天还没测血氧</string>
+    <string name="home_no_stress">这两天还没测压力</string>
+    <string name="home_sleep_short">睡得有点短</string>
+    <string name="home_sleep_ok">睡得够</string>
+    <string name="home_sleep_almost">还差一点</string>
+    <string name="home_goal_reached">目标达成</string>
+    <string name="home_goal_left">还差 %1$d 步</string>
+    <string name="home_hr_detail">平均 %1$d\n最高 %2$d</string>
+    <string name="home_hr_detail_last">平均 %1$d\n最高 %2$d\n最近 %3$d</string>
+    <string name="home_sleep_score">睡眠分 %1$d</string>
+    <string name="home_refresh_failed">没刷新成功，还是刚才的数据</string>
+    <string name="home_updated">更新于 %1$s</string>
+    <string name="home_refresh">刷新</string>
+
+    <!-- 对话 -->
+    <string name="chat_title">问问身体</string>
+    <string name="chat_hint">比如：我昨晚睡得怎么样</string>
+    <string name="chat_send">发送</string>
+    <string name="chat_thinking">正在看你的数据…</string>
+    <string name="chat_welcome">我是照着你手环的数据说话，问什么都行。</string>
+    <string name="chat_q1">我昨晚睡得怎么样</string>
+    <string name="chat_q2">今天该走多少步</string>
+    <string name="chat_q3">我最近身体怎么样</string>
+    <string name="chat_no_ai">还没填 AI 接口，先去设置里填一下。</string>
+    <string name="chat_not_logged_in">还没登录小米账号，读不到手环数据。</string>
+    <string name="chat_empty_answer">AI 这次没回话，再问一次试试。</string>
+    <string name="chat_go_settings">去设置</string>
+    <string name="chat_failed">没问成：%1$s</string>
+
+    <!-- 设置 -->
+    <string name="settings_title">设置</string>
+    <string name="settings_profile_title">我的信息</string>
+    <string name="settings_profile_desc">填一次就好，AI 会照着这个看你。</string>
+    <string name="settings_height">身高（厘米）</string>
+    <string name="settings_weight">体重（公斤）</string>
+    <string name="settings_age">年龄</string>
+    <string name="settings_gender">性别</string>
+    <string name="settings_gender_male">男</string>
+    <string name="settings_gender_female">女</string>
+    <string name="settings_step_goal">每天目标步数</string>
+    <string name="settings_save">保存</string>
+    <string name="settings_saved">已保存</string>
+    <string name="settings_ai_title">AI 接口</string>
+    <string name="settings_ai_desc">填地址和密钥，再选一个模型。</string>
+    <string name="settings_ai_configured">已配置：%1$s</string>
+    <string name="settings_ai_not_configured">还没配置</string>
+    <string name="settings_ai_open">去填写</string>
+    <string name="settings_notify_title">每天早上的提醒</string>
+    <string name="settings_notify_desc">每天早上八点，把昨天的情况说给你听。</string>
+    <string name="settings_notify_test">试一下提醒</string>
+    <string name="settings_notify_sent">已经发出去了，看通知栏。</string>
+    <string name="settings_battery">让后台别杀它</string>
+    <string name="settings_battery_ok">已经在白名单里了</string>
+    <string name="settings_battery_manual">去设置里手动把它放进白名单吧</string>
+    <string name="settings_account_title">账号</string>
+    <string name="settings_logout">退出登录</string>
+    <string name="settings_logout_title">退出小米账号</string>
+    <string name="settings_logout_msg">退出后首页会不再显示手环数据，重新登录就能恢复。</string>
+    <string name="settings_logout_confirm">退出登录</string>
+    <string name="settings_cancel">取消</string>
+    <string name="settings_logged_in">已登录小米账号</string>
+    <string name="settings_logged_out">已退出登录</string>
+    <string name="settings_not_logged_in">还没登录</string>
+
+    <!-- AI 接口配置 -->
+    <string name="ai_title">AI 接口</string>
+    <string name="ai_desc">填一个兼容 OpenAI 的接口地址和密钥。密钥只存在这台手机上。</string>
+    <string name="ai_endpoint">接口地址</string>
+    <string name="ai_endpoint_hint">https://你的地址/v1/chat/completions</string>
+    <string name="ai_key">密钥</string>
+    <string name="ai_key_hint">sk-…</string>
+    <string name="ai_model">模型</string>
+    <string name="ai_model_hint">填模型名，或点下面的按钮拉取</string>
+    <string name="ai_fetch_models">拉取模型</string>
+    <string name="ai_fetching">正在拉取模型…</string>
+    <string name="ai_fetched">拉到 %1$d 个模型，点一个来用。</string>
+    <string name="ai_fetch_none">没拉到模型，检查地址和密钥。</string>
+    <string name="ai_save">保存配置</string>
+    <string name="ai_test">测试模型</string>
+    <string name="ai_testing">正在测试…</string>
+    <string name="ai_test_ok">能用，%1$d 毫秒后回话：%2$s</string>
+    <string name="ai_test_failed">没测通：%1$s</string>
+    <string name="ai_saved">配置已保存</string>
+    <string name="ai_endpoint_empty">先填接口地址</string>
+    <string name="ai_key_empty">先填密钥</string>
+    <string name="ai_model_empty">先填模型名</string>
+    <string name="ai_models_label">拉到的模型</string>
+
+    <!-- 登录 -->
+    <string name="login_title">登录小米账号</string>
+    <string name="login_done">登录好了</string>
+    <string name="login_loading">正在打开登录页…</string>
+
+    <!-- 通用 -->
+    <string name="back">返回</string>
+    <string name="loading">加载中…</string>
+
+    <!-- 开屏 -->
+    <string name="splash_welcome">欢迎回来，%1$s</string>
+    <string name="splash_welcome_plain">欢迎回来</string>
+
+    <!-- 首次使用 -->
+    <string name="welcome_title">您的私人健康管家</string>
+    <string name="welcome_desc">每天早上告诉你昨晚睡得怎么样、今天走了多少步。</string>
+    <string name="welcome_login">登录账号</string>
+    <string name="welcome_register">注册账号</string>
+
+    <!-- 首页：趋势 -->
+    <string name="home_trend_title">近 7 天</string>
+    <string name="home_trend_sleep">睡眠</string>
+    <string name="home_trend_steps">步数</string>
+    <string name="home_trend_hr">心率</string>
+    <string name="home_trend_avg">这周平均 %1$s</string>
+    <string name="home_trend_empty">这周还没有数据传上来</string>
+
+    <!-- 首页：血压 -->
+    <string name="home_bp_title">血压</string>
+    <string name="home_bp_add">记一次</string>
+    <string name="home_bp_unit">毫米汞柱</string>
+    <string name="home_bp_empty">还没记录过血压，点右上角记一次</string>
+    <string name="home_bp_sub">%1$s 测的</string>
+
+    <!-- 紧急联系人 -->
+    <string name="emergency_call">打给 %1$s</string>
+    <string name="emergency_not_set">还没设置紧急联系人</string>
+    <string name="emergency_call_failed">打不开拨号盘，直接用电话打给他吧</string>
+    <string name="emergency_go_set">去设置</string>
+
+    <!-- 设置：外观 -->
+    <string name="settings_appearance_title">外观</string>
+    <string name="settings_theme_label">深浅</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_accent_label">配色</string>
+    <string name="scheme_lime">青柠</string>
+    <string name="scheme_sky">海盐蓝</string>
+    <string name="scheme_peach">蜜桃</string>
+    <string name="scheme_oat">燕麦</string>
+    <string name="scheme_mint">薄荷</string>
+    <string name="scheme_lilac">丁香</string>
+    <string name="settings_font_label">字体大小</string>
+    <string name="font_s">标准</string>
+    <string name="font_m">大</string>
+    <string name="font_l">特大</string>
+    <string name="font_xl">超大</string>
+    <string name="accent_blue">蓝</string>
+    <string name="accent_violet">紫</string>
+    <string name="accent_pink">粉</string>
+    <string name="accent_amber">琥珀</string>
+    <string name="accent_mint">薄荷</string>
+
+    <!-- 设置：称呼与紧急联系人 -->
+    <string name="settings_nickname">称呼</string>
+    <string name="settings_nickname_hint">开屏会显示「欢迎回来，…」</string>
+    <string name="settings_emergency_title">紧急联系人</string>
+    <string name="settings_emergency_desc">身体不舒服时，首页一键打给他。</string>
+    <string name="settings_emergency_name">姓名</string>
+    <string name="settings_emergency_phone">电话</string>
+    <string name="settings_bp_title">血压记录</string>
+    <string name="settings_bp_desc">手环测不了血压，在这里手动记。</string>
+    <string name="settings_bp_open">查看全部</string>
+
+    <!-- 血压记录页 -->
+    <string name="bp_title">血压记录</string>
+    <string name="bp_sys">高压（收缩压）</string>
+    <string name="bp_dia">低压（舒张压）</string>
+    <string name="bp_save">记下来</string>
+    <string name="bp_saved">记下了</string>
+    <string name="bp_empty">还没有记录，上面填两个数就能记一次。</string>
+    <string name="bp_delete">删除</string>
+    <string name="bp_value">%1$d / %2$d</string>
+    <string name="bp_sys_empty">先填高压</string>
+    <string name="bp_dia_empty">先填低压</string>
+
+    <!-- 开屏副标题 -->
+    <string name="splash_subtitle">HEALTH DIARY</string>
+
+    <!-- 饮食 -->
+    <string name="nav_diet">饮食</string>
+    <string name="diet_title">今天吃了什么</string>
+    <string name="diet_meal_breakfast">早餐</string>
+    <string name="diet_meal_lunch">午餐</string>
+    <string name="diet_meal_dinner">晚餐</string>
+    <string name="diet_meal_snack">加餐</string>
+    <string name="diet_add">加一条</string>
+    <string name="diet_food">吃了什么</string>
+    <string name="diet_food_hint">比如：米饭</string>
+    <string name="diet_grams">多少克</string>
+    <string name="diet_save">记下来</string>
+    <string name="diet_cancel">取消</string>
+    <string name="diet_item">%1$s %2$d 克</string>
+    <string name="diet_kcal">%1$d 千卡</string>
+    <string name="diet_kcal_unknown">还没算</string>
+    <string name="diet_estimating">正在算…</string>
+    <string name="diet_no_ai">还没填 AI 接口，算不了卡路里</string>
+    <string name="diet_empty">还没记，点下面加一条</string>
+    <string name="diet_total_empty">今天还没记</string>
+    <string name="diet_total_none">卡路里还没算</string>
+    <string name="label_sleep">睡眠</string>
+    <string name="diet_total">今天一共 %1$d 千卡</string>
+    <string name="diet_total_pending">还有 %1$d 条没算出来</string>
+    <string name="diet_food_empty">先写吃了什么</string>
+    <string name="diet_grams_empty">再写多少克</string>
+    <string name="diet_delete">删除</string>
+    <string name="diet_saved">记下了</string>
+
+    <!-- 体重 -->
+    <string name="weight_title">体重</string>
+    <string name="weight_today">今日体重</string>
+    <string name="weight_history">看过往</string>
+    <string name="weight_unit">公斤</string>
+    <string name="weight_input">今天的体重</string>
+    <string name="weight_save">记下来</string>
+    <string name="weight_not_today">今天还没称</string>
+    <string name="weight_last">上次是 %1$s，%2$s 公斤</string>
+    <string name="weight_delta_up">比上次多 %1$s 公斤</string>
+    <string name="weight_delta_down">比上次少 %1$s 公斤</string>
+    <string name="weight_delta_same">和上次一样</string>
+    <string name="weight_empty">还没有记录，上面填一个数就能开始</string>
+    <string name="weight_saved">记下了</string>
+    <string name="weight_empty_input">先填体重</string>
+    <string name="weight_chart_title">近 30 天</string>
+</resources>

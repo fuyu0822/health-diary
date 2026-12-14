@@ -1,0 +1,699 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 鍏閰嶈壊 x 娣辨祬涓ゅ锛屽叡鍗佷簩濂椾富棰樸€傝繍琛屾椂鎸夎缃寫涓€濂椼€?-->
+    <style name="Theme.Health.Light.lime" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/accent_lime</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryText">@color/accent_text_lime_l</item>
+        <item name="colorPrimaryContainer">@color/container_lime_l</item>
+        <item name="colorOnPrimaryContainer">@color/ink_lime_l</item>
+        <item name="colorSecondary">@color/accent_lime</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/container_lime_l</item>
+        <item name="colorOnSecondaryContainer">@color/ink_lime_l</item>
+        <item name="colorSurface">@color/surface_lime_l</item>
+        <item name="colorOnSurface">@color/ink_lime_l</item>
+        <item name="colorSurfaceVariant">@color/variant_lime_l</item>
+        <item name="colorOnSurfaceVariant">@color/sub_lime_l</item>
+        <item name="android:colorBackground">@color/bg_lime_l</item>
+        <item name="colorOnBackground">@color/ink_lime_l</item>
+        <item name="colorOutline">@color/line_lime_l</item>
+        <item name="glassEdge">@color/surface_lime_l</item>
+        <item name="pageBackground">@color/bg_lime_l</item>
+        <item name="colorError">@color/danger_l</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/danger_container_l</item>
+        <item name="colorOnErrorContainer">@color/danger_l</item>
+        <item name="colorGood">@color/good_l</item>
+        <item name="colorGoodContainer">@color/good_container_l</item>
+        <item name="colorWarn">@color/warn_l</item>
+        <item name="colorWarnContainer">@color/warn_container_l</item>
+        <item name="android:windowBackground">@color/bg_lime_l</item>
+        <item name="android:statusBarColor">@color/bg_lime_l</item>
+        <item name="android:navigationBarColor">@color/surface_lime_l</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Health.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Health.Title</item>
+        <item name="materialButtonStyle">@style/Widget.Health.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Health.BottomNav</item>
+        <item name="toolbarStyle">@style/Widget.Health.Toolbar</item>
+    </style>
+
+    <style name="Theme.Health.Light.sky" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/accent_sky</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryText">@color/accent_text_sky_l</item>
+        <item name="colorPrimaryContainer">@color/container_sky_l</item>
+        <item name="colorOnPrimaryContainer">@color/ink_sky_l</item>
+        <item name="colorSecondary">@color/accent_sky</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/container_sky_l</item>
+        <item name="colorOnSecondaryContainer">@color/ink_sky_l</item>
+        <item name="colorSurface">@color/surface_sky_l</item>
+        <item name="colorOnSurface">@color/ink_sky_l</item>
+        <item name="colorSurfaceVariant">@color/variant_sky_l</item>
+        <item name="colorOnSurfaceVariant">@color/sub_sky_l</item>
+        <item name="android:colorBackground">@color/bg_sky_l</item>
+        <item name="colorOnBackground">@color/ink_sky_l</item>
+        <item name="colorOutline">@color/line_sky_l</item>
+        <item name="glassEdge">@color/surface_sky_l</item>
+        <item name="pageBackground">@color/bg_sky_l</item>
+        <item name="colorError">@color/danger_l</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/danger_container_l</item>
+        <item name="colorOnErrorContainer">@color/danger_l</item>
+        <item name="colorGood">@color/good_l</item>
+        <item name="colorGoodContainer">@color/good_container_l</item>
+        <item name="colorWarn">@color/warn_l</item>
+        <item name="colorWarnContainer">@color/warn_container_l</item>
+        <item name="android:windowBackground">@color/bg_sky_l</item>
+        <item name="android:statusBarColor">@color/bg_sky_l</item>
+        <item name="android:navigationBarColor">@color/surface_sky_l</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Health.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Health.Title</item>
+        <item name="materialButtonStyle">@style/Widget.Health.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Health.BottomNav</item>
+        <item name="toolbarStyle">@style/Widget.Health.Toolbar</item>
+    </style>
+
+    <style name="Theme.Health.Light.peach" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/accent_peach</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryText">@color/accent_text_peach_l</item>
+        <item name="colorPrimaryContainer">@color/container_peach_l</item>
+        <item name="colorOnPrimaryContainer">@color/ink_peach_l</item>
+        <item name="colorSecondary">@color/accent_peach</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/container_peach_l</item>
+        <item name="colorOnSecondaryContainer">@color/ink_peach_l</item>
+        <item name="colorSurface">@color/surface_peach_l</item>
+        <item name="colorOnSurface">@color/ink_peach_l</item>
+        <item name="colorSurfaceVariant">@color/variant_peach_l</item>
+        <item name="colorOnSurfaceVariant">@color/sub_peach_l</item>
+        <item name="android:colorBackground">@color/bg_peach_l</item>
+        <item name="colorOnBackground">@color/ink_peach_l</item>
+        <item name="colorOutline">@color/line_peach_l</item>
+        <item name="glassEdge">@color/surface_peach_l</item>
+        <item name="pageBackground">@color/bg_peach_l</item>
+        <item name="colorError">@color/danger_l</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/danger_container_l</item>
+        <item name="colorOnErrorContainer">@color/danger_l</item>
+        <item name="colorGood">@color/good_l</item>
+        <item name="colorGoodContainer">@color/good_container_l</item>
+        <item name="colorWarn">@color/warn_l</item>
+        <item name="colorWarnContainer">@color/warn_container_l</item>
+        <item name="android:windowBackground">@color/bg_peach_l</item>
+        <item name="android:statusBarColor">@color/bg_peach_l</item>
+        <item name="android:navigationBarColor">@color/surface_peach_l</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Health.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Health.Title</item>
+        <item name="materialButtonStyle">@style/Widget.Health.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Health.BottomNav</item>
+        <item name="toolbarStyle">@style/Widget.Health.Toolbar</item>
+    </style>
+
+    <style name="Theme.Health.Light.oat" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/accent_oat</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryText">@color/accent_text_oat_l</item>
+        <item name="colorPrimaryContainer">@color/container_oat_l</item>
+        <item name="colorOnPrimaryContainer">@color/ink_oat_l</item>
+        <item name="colorSecondary">@color/accent_oat</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/container_oat_l</item>
+        <item name="colorOnSecondaryContainer">@color/ink_oat_l</item>
+        <item name="colorSurface">@color/surface_oat_l</item>
+        <item name="colorOnSurface">@color/ink_oat_l</item>
+        <item name="colorSurfaceVariant">@color/variant_oat_l</item>
+        <item name="colorOnSurfaceVariant">@color/sub_oat_l</item>
+        <item name="android:colorBackground">@color/bg_oat_l</item>
+        <item name="colorOnBackground">@color/ink_oat_l</item>
+        <item name="colorOutline">@color/line_oat_l</item>
+        <item name="glassEdge">@color/surface_oat_l</item>
+        <item name="pageBackground">@color/bg_oat_l</item>
+        <item name="colorError">@color/danger_l</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/danger_container_l</item>
+        <item name="colorOnErrorContainer">@color/danger_l</item>
+        <item name="colorGood">@color/good_l</item>
+        <item name="colorGoodContainer">@color/good_container_l</item>
+        <item name="colorWarn">@color/warn_l</item>
+        <item name="colorWarnContainer">@color/warn_container_l</item>
+        <item name="android:windowBackground">@color/bg_oat_l</item>
+        <item name="android:statusBarColor">@color/bg_oat_l</item>
+        <item name="android:navigationBarColor">@color/surface_oat_l</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Health.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Health.Title</item>
+        <item name="materialButtonStyle">@style/Widget.Health.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Health.BottomNav</item>
+        <item name="toolbarStyle">@style/Widget.Health.Toolbar</item>
+    </style>
+
+    <style name="Theme.Health.Light.mint" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/accent_mint</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryText">@color/accent_text_mint_l</item>
+        <item name="colorPrimaryContainer">@color/container_mint_l</item>
+        <item name="colorOnPrimaryContainer">@color/ink_mint_l</item>
+        <item name="colorSecondary">@color/accent_mint</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/container_mint_l</item>
+        <item name="colorOnSecondaryContainer">@color/ink_mint_l</item>
+        <item name="colorSurface">@color/surface_mint_l</item>
+        <item name="colorOnSurface">@color/ink_mint_l</item>
+        <item name="colorSurfaceVariant">@color/variant_mint_l</item>
+        <item name="colorOnSurfaceVariant">@color/sub_mint_l</item>
+        <item name="android:colorBackground">@color/bg_mint_l</item>
+        <item name="colorOnBackground">@color/ink_mint_l</item>
+        <item name="colorOutline">@color/line_mint_l</item>
+        <item name="glassEdge">@color/surface_mint_l</item>
+        <item name="pageBackground">@color/bg_mint_l</item>
+        <item name="colorError">@color/danger_l</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/danger_container_l</item>
+        <item name="colorOnErrorContainer">@color/danger_l</item>
+        <item name="colorGood">@color/good_l</item>
+        <item name="colorGoodContainer">@color/good_container_l</item>
+        <item name="colorWarn">@color/warn_l</item>
+        <item name="colorWarnContainer">@color/warn_container_l</item>
+        <item name="android:windowBackground">@color/bg_mint_l</item>
+        <item name="android:statusBarColor">@color/bg_mint_l</item>
+        <item name="android:navigationBarColor">@color/surface_mint_l</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Health.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Health.Title</item>
+        <item name="materialButtonStyle">@style/Widget.Health.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Health.BottomNav</item>
+        <item name="toolbarStyle">@style/Widget.Health.Toolbar</item>
+    </style>
+
+    <style name="Theme.Health.Light.lilac" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/accent_lilac</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryText">@color/accent_text_lilac_l</item>
+        <item name="colorPrimaryContainer">@color/container_lilac_l</item>
+        <item name="colorOnPrimaryContainer">@color/ink_lilac_l</item>
+        <item name="colorSecondary">@color/accent_lilac</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/container_lilac_l</item>
+        <item name="colorOnSecondaryContainer">@color/ink_lilac_l</item>
+        <item name="colorSurface">@color/surface_lilac_l</item>
+        <item name="colorOnSurface">@color/ink_lilac_l</item>
+        <item name="colorSurfaceVariant">@color/variant_lilac_l</item>
+        <item name="colorOnSurfaceVariant">@color/sub_lilac_l</item>
+        <item name="android:colorBackground">@color/bg_lilac_l</item>
+        <item name="colorOnBackground">@color/ink_lilac_l</item>
+        <item name="colorOutline">@color/line_lilac_l</item>
+        <item name="glassEdge">@color/surface_lilac_l</item>
+        <item name="pageBackground">@color/bg_lilac_l</item>
+        <item name="colorError">@color/danger_l</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/danger_container_l</item>
+        <item name="colorOnErrorContainer">@color/danger_l</item>
+        <item name="colorGood">@color/good_l</item>
+        <item name="colorGoodContainer">@color/good_container_l</item>
+        <item name="colorWarn">@color/warn_l</item>
+        <item name="colorWarnContainer">@color/warn_container_l</item>
+        <item name="android:windowBackground">@color/bg_lilac_l</item>
+        <item name="android:statusBarColor">@color/bg_lilac_l</item>
+        <item name="android:navigationBarColor">@color/surface_lilac_l</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Health.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Health.Title</item>
+        <item name="materialButtonStyle">@style/Widget.Health.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Health.BottomNav</item>
+        <item name="toolbarStyle">@style/Widget.Health.Toolbar</item>
+    </style>
+
+    <style name="Theme.Health.Dark.lime" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_lime</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryText">@color/accent_text_lime_d</item>
+        <item name="colorPrimaryContainer">@color/container_lime_d</item>
+        <item name="colorOnPrimaryContainer">@color/ink_lime_d</item>
+        <item name="colorSecondary">@color/accent_lime</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/container_lime_d</item>
+        <item name="colorOnSecondaryContainer">@color/ink_lime_d</item>
+        <item name="colorSurface">@color/surface_lime_d</item>
+        <item name="colorOnSurface">@color/ink_lime_d</item>
+        <item name="colorSurfaceVariant">@color/variant_lime_d</item>
+        <item name="colorOnSurfaceVariant">@color/sub_lime_d</item>
+        <item name="android:colorBackground">@color/bg_lime_d</item>
+        <item name="colorOnBackground">@color/ink_lime_d</item>
+        <item name="colorOutline">@color/line_lime_d</item>
+        <item name="glassEdge">@color/surface_lime_d</item>
+        <item name="pageBackground">@color/bg_lime_d</item>
+        <item name="colorError">@color/danger_d</item>
+        <item name="colorOnError">@color/on_accent</item>
+        <item name="colorErrorContainer">@color/danger_container_d</item>
+        <item name="colorOnErrorContainer">@color/danger_d</item>
+        <item name="colorGood">@color/good_d</item>
+        <item name="colorGoodContainer">@color/good_container_d</item>
+        <item name="colorWarn">@color/warn_d</item>
+        <item name="colorWarnContainer">@color/warn_container_d</item>
+        <item name="android:windowBackground">@color/bg_lime_d</item>
+        <item name="android:statusBarColor">@color/bg_lime_d</item>
+        <item name="android:navigationBarColor">@color/surface_lime_d</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Health.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Health.Title</item>
+        <item name="materialButtonStyle">@style/Widget.Health.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Health.BottomNav</item>
+        <item name="toolbarStyle">@style/Widget.Health.Toolbar</item>
+    </style>
+
+    <style name="Theme.Health.Dark.sky" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_sky</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryText">@color/accent_text_sky_d</item>
+        <item name="colorPrimaryContainer">@color/container_sky_d</item>
+        <item name="colorOnPrimaryContainer">@color/ink_sky_d</item>
+        <item name="colorSecondary">@color/accent_sky</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/container_sky_d</item>
+        <item name="colorOnSecondaryContainer">@color/ink_sky_d</item>
+        <item name="colorSurface">@color/surface_sky_d</item>
+        <item name="colorOnSurface">@color/ink_sky_d</item>
+        <item name="colorSurfaceVariant">@color/variant_sky_d</item>
+        <item name="colorOnSurfaceVariant">@color/sub_sky_d</item>
+        <item name="android:colorBackground">@color/bg_sky_d</item>
+        <item name="colorOnBackground">@color/ink_sky_d</item>
+        <item name="colorOutline">@color/line_sky_d</item>
+        <item name="glassEdge">@color/surface_sky_d</item>
+        <item name="pageBackground">@color/bg_sky_d</item>
+        <item name="colorError">@color/danger_d</item>
+        <item name="colorOnError">@color/on_accent</item>
+        <item name="colorErrorContainer">@color/danger_container_d</item>
+        <item name="colorOnErrorContainer">@color/danger_d</item>
+        <item name="colorGood">@color/good_d</item>
+        <item name="colorGoodContainer">@color/good_container_d</item>
+        <item name="colorWarn">@color/warn_d</item>
+        <item name="colorWarnContainer">@color/warn_container_d</item>
+        <item name="android:windowBackground">@color/bg_sky_d</item>
+        <item name="android:statusBarColor">@color/bg_sky_d</item>
+        <item name="android:navigationBarColor">@color/surface_sky_d</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Health.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Health.Title</item>
+        <item name="materialButtonStyle">@style/Widget.Health.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Health.BottomNav</item>
+        <item name="toolbarStyle">@style/Widget.Health.Toolbar</item>
+    </style>
+
+    <style name="Theme.Health.Dark.peach" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_peach</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryText">@color/accent_text_peach_d</item>
+        <item name="colorPrimaryContainer">@color/container_peach_d</item>
+        <item name="colorOnPrimaryContainer">@color/ink_peach_d</item>
+        <item name="colorSecondary">@color/accent_peach</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/container_peach_d</item>
+        <item name="colorOnSecondaryContainer">@color/ink_peach_d</item>
+        <item name="colorSurface">@color/surface_peach_d</item>
+        <item name="colorOnSurface">@color/ink_peach_d</item>
+        <item name="colorSurfaceVariant">@color/variant_peach_d</item>
+        <item name="colorOnSurfaceVariant">@color/sub_peach_d</item>
+        <item name="android:colorBackground">@color/bg_peach_d</item>
+        <item name="colorOnBackground">@color/ink_peach_d</item>
+        <item name="colorOutline">@color/line_peach_d</item>
+        <item name="glassEdge">@color/surface_peach_d</item>
+        <item name="pageBackground">@color/bg_peach_d</item>
+        <item name="colorError">@color/danger_d</item>
+        <item name="colorOnError">@color/on_accent</item>
+        <item name="colorErrorContainer">@color/danger_container_d</item>
+        <item name="colorOnErrorContainer">@color/danger_d</item>
+        <item name="colorGood">@color/good_d</item>
+        <item name="colorGoodContainer">@color/good_container_d</item>
+        <item name="colorWarn">@color/warn_d</item>
+        <item name="colorWarnContainer">@color/warn_container_d</item>
+        <item name="android:windowBackground">@color/bg_peach_d</item>
+        <item name="android:statusBarColor">@color/bg_peach_d</item>
+        <item name="android:navigationBarColor">@color/surface_peach_d</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Health.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Health.Title</item>
+        <item name="materialButtonStyle">@style/Widget.Health.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Health.BottomNav</item>
+        <item name="toolbarStyle">@style/Widget.Health.Toolbar</item>
+    </style>
+
+    <style name="Theme.Health.Dark.oat" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_oat</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryText">@color/accent_text_oat_d</item>
+        <item name="colorPrimaryContainer">@color/container_oat_d</item>
+        <item name="colorOnPrimaryContainer">@color/ink_oat_d</item>
+        <item name="colorSecondary">@color/accent_oat</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/container_oat_d</item>
+        <item name="colorOnSecondaryContainer">@color/ink_oat_d</item>
+        <item name="colorSurface">@color/surface_oat_d</item>
+        <item name="colorOnSurface">@color/ink_oat_d</item>
+        <item name="colorSurfaceVariant">@color/variant_oat_d</item>
+        <item name="colorOnSurfaceVariant">@color/sub_oat_d</item>
+        <item name="android:colorBackground">@color/bg_oat_d</item>
+        <item name="colorOnBackground">@color/ink_oat_d</item>
+        <item name="colorOutline">@color/line_oat_d</item>
+        <item name="glassEdge">@color/surface_oat_d</item>
+        <item name="pageBackground">@color/bg_oat_d</item>
+        <item name="colorError">@color/danger_d</item>
+        <item name="colorOnError">@color/on_accent</item>
+        <item name="colorErrorContainer">@color/danger_container_d</item>
+        <item name="colorOnErrorContainer">@color/danger_d</item>
+        <item name="colorGood">@color/good_d</item>
+        <item name="colorGoodContainer">@color/good_container_d</item>
+        <item name="colorWarn">@color/warn_d</item>
+        <item name="colorWarnContainer">@color/warn_container_d</item>
+        <item name="android:windowBackground">@color/bg_oat_d</item>
+        <item name="android:statusBarColor">@color/bg_oat_d</item>
+        <item name="android:navigationBarColor">@color/surface_oat_d</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Health.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Health.Title</item>
+        <item name="materialButtonStyle">@style/Widget.Health.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Health.BottomNav</item>
+        <item name="toolbarStyle">@style/Widget.Health.Toolbar</item>
+    </style>
+
+    <style name="Theme.Health.Dark.mint" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_mint</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryText">@color/accent_text_mint_d</item>
+        <item name="colorPrimaryContainer">@color/container_mint_d</item>
+        <item name="colorOnPrimaryContainer">@color/ink_mint_d</item>
+        <item name="colorSecondary">@color/accent_mint</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/container_mint_d</item>
+        <item name="colorOnSecondaryContainer">@color/ink_mint_d</item>
+        <item name="colorSurface">@color/surface_mint_d</item>
+        <item name="colorOnSurface">@color/ink_mint_d</item>
+        <item name="colorSurfaceVariant">@color/variant_mint_d</item>
+        <item name="colorOnSurfaceVariant">@color/sub_mint_d</item>
+        <item name="android:colorBackground">@color/bg_mint_d</item>
+        <item name="colorOnBackground">@color/ink_mint_d</item>
+        <item name="colorOutline">@color/line_mint_d</item>
+        <item name="glassEdge">@color/surface_mint_d</item>
+        <item name="pageBackground">@color/bg_mint_d</item>
+        <item name="colorError">@color/danger_d</item>
+        <item name="colorOnError">@color/on_accent</item>
+        <item name="colorErrorContainer">@color/danger_container_d</item>
+        <item name="colorOnErrorContainer">@color/danger_d</item>
+        <item name="colorGood">@color/good_d</item>
+        <item name="colorGoodContainer">@color/good_container_d</item>
+        <item name="colorWarn">@color/warn_d</item>
+        <item name="colorWarnContainer">@color/warn_container_d</item>
+        <item name="android:windowBackground">@color/bg_mint_d</item>
+        <item name="android:statusBarColor">@color/bg_mint_d</item>
+        <item name="android:navigationBarColor">@color/surface_mint_d</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Health.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Health.Title</item>
+        <item name="materialButtonStyle">@style/Widget.Health.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Health.BottomNav</item>
+        <item name="toolbarStyle">@style/Widget.Health.Toolbar</item>
+    </style>
+
+    <style name="Theme.Health.Dark.lilac" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_lilac</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryText">@color/accent_text_lilac_d</item>
+        <item name="colorPrimaryContainer">@color/container_lilac_d</item>
+        <item name="colorOnPrimaryContainer">@color/ink_lilac_d</item>
+        <item name="colorSecondary">@color/accent_lilac</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/container_lilac_d</item>
+        <item name="colorOnSecondaryContainer">@color/ink_lilac_d</item>
+        <item name="colorSurface">@color/surface_lilac_d</item>
+        <item name="colorOnSurface">@color/ink_lilac_d</item>
+        <item name="colorSurfaceVariant">@color/variant_lilac_d</item>
+        <item name="colorOnSurfaceVariant">@color/sub_lilac_d</item>
+        <item name="android:colorBackground">@color/bg_lilac_d</item>
+        <item name="colorOnBackground">@color/ink_lilac_d</item>
+        <item name="colorOutline">@color/line_lilac_d</item>
+        <item name="glassEdge">@color/surface_lilac_d</item>
+        <item name="pageBackground">@color/bg_lilac_d</item>
+        <item name="colorError">@color/danger_d</item>
+        <item name="colorOnError">@color/on_accent</item>
+        <item name="colorErrorContainer">@color/danger_container_d</item>
+        <item name="colorOnErrorContainer">@color/danger_d</item>
+        <item name="colorGood">@color/good_d</item>
+        <item name="colorGoodContainer">@color/good_container_d</item>
+        <item name="colorWarn">@color/warn_d</item>
+        <item name="colorWarnContainer">@color/warn_container_d</item>
+        <item name="android:windowBackground">@color/bg_lilac_d</item>
+        <item name="android:statusBarColor">@color/bg_lilac_d</item>
+        <item name="android:navigationBarColor">@color/surface_lilac_d</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Health.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Health.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Health.Caption</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Health.Title</item>
+        <item name="materialButtonStyle">@style/Widget.Health.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Health.BottomNav</item>
+        <item name="toolbarStyle">@style/Widget.Health.Toolbar</item>
+    </style>
+
+    <!-- 瀛楀彿闃舵锛氭鏂?18sp锛屾爣绛?17sp锛岃鏄?16sp锛屽叧閿暟瀛?30sp 璧?-->
+    <style name="TextAppearance.Health.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TextAppearance.Health.Label" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_label</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="TextAppearance.Health.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="TextAppearance.Health.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 鍏抽敭鏁板瓧锛氱瓑瀹芥暟瀛楋紝鍒锋柊鏃舵暟鍊煎彉浜嗕篃涓嶅乏鍙虫姈 -->
+    <style name="TextAppearance.Health.Value" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">@dimen/text_value</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+
+    <style name="TextAppearance.Health.Display" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textSize">@dimen/text_display</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+
+    <style name="TextAppearance.Health.Nav" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">@dimen/text_nav</item>
+    </style>
+
+    <!-- 鎵佸钩鍗＄墖锛氱函鑹层€佹棤闃村奖銆佹棤鎻忚竟 -->
+    <style name="Widget.Health.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/colorSurface</item>
+        <item name="cardCornerRadius">@dimen/radius_card</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="rippleColor">?attr/colorPrimary</item>
+    </style>
+
+    <!-- 娣辫壊鍗＄墖锛氬仛瑙嗚閿氱偣鐢紝姣斿 AI 绠€鎶?-->
+    <style name="Widget.Health.Card.Dark" parent="Widget.Health.Card">
+        <item name="cardBackgroundColor">?attr/colorOnSurface</item>
+        <item name="rippleColor">?attr/colorSurface</item>
+    </style>
+
+    <style name="Widget.Health.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/touch_button</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">?attr/colorOnPrimary</item>
+        <item name="backgroundTint">?attr/colorPrimary</item>
+        <item name="cornerRadius">@dimen/radius_control</item>
+        <item name="rippleColor">?attr/colorOnPrimary</item>
+        <item name="iconSize">@dimen/icon_md</item>
+        <item name="iconPadding">@dimen/space_s</item>
+        <item name="iconTint">?attr/colorOnPrimary</item>
+        <item name="android:paddingStart">@dimen/space_xl</item>
+        <item name="android:paddingEnd">@dimen/space_xl</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Widget.Health.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/touch_button</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">?attr/colorPrimaryText</item>
+        <item name="strokeColor">?attr/colorPrimaryText</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">@dimen/radius_control</item>
+        <item name="rippleColor">?attr/colorPrimary</item>
+        <item name="iconTint">?attr/colorPrimaryText</item>
+        <item name="iconSize">@dimen/icon_md</item>
+        <item name="iconPadding">@dimen/space_s</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Widget.Health.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">@dimen/touch_min</item>
+        <item name="android:textSize">@dimen/text_label</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">?attr/colorPrimaryText</item>
+        <item name="rippleColor">?attr/colorPrimary</item>
+        <item name="iconTint">?attr/colorPrimaryText</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Widget.Health.Input" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/radius_control</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_control</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_control</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_control</item>
+        <item name="boxStrokeColor">?attr/colorOutline</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="hintTextColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:textColorHint">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="Widget.Health.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">?attr/colorSurface</item>
+        <item name="itemIconSize">@dimen/icon_lg</item>
+        <item name="itemTextAppearanceActive">@style/TextAppearance.Health.Nav</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.Health.Nav</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="itemIconTint">@color/nav_item</item>
+        <item name="itemTextColor">@color/nav_item</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.Health.NavIndicator</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Widget.Health.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">?attr/colorPrimary</item>
+        <item name="android:width">64dp</item>
+        <item name="android:height">36dp</item>
+    </style>
+
+    <style name="Widget.Health.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="titleTextAppearance">@style/TextAppearance.Health.Title</item>
+        <item name="titleTextColor">?attr/colorOnSurface</item>
+        <item name="navigationIconTint">?attr/colorOnSurface</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:minHeight">56dp</item>
+    </style>
+
+    <!-- 鑱婂ぉ姘旀场 -->
+    <style name="Widget.Health.Bubble.Ai" parent="">
+        <item name="android:background">@drawable/bg_bubble_ai</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+        <item name="android:paddingStart">@dimen/space_l</item>
+        <item name="android:paddingEnd">@dimen/space_l</item>
+        <item name="android:paddingTop">@dimen/space_m</item>
+        <item name="android:paddingBottom">@dimen/space_m</item>
+    </style>
+
+    <style name="Widget.Health.Bubble.Me" parent="">
+        <item name="android:background">@drawable/bg_bubble_me</item>
+        <item name="android:textColor">?attr/colorOnPrimary</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+        <item name="android:paddingStart">@dimen/space_l</item>
+        <item name="android:paddingEnd">@dimen/space_l</item>
+        <item name="android:paddingTop">@dimen/space_m</item>
+        <item name="android:paddingBottom">@dimen/space_m</item>
+    </style>
+
+    <!-- 鐘舵€佸皬鏍囩 -->
+    <style name="Widget.Health.Chip" parent="">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingStart">@dimen/space_m</item>
+        <item name="android:paddingEnd">@dimen/space_m</item>
+        <item name="android:paddingTop">@dimen/space_xs</item>
+        <item name="android:paddingBottom">@dimen/space_xs</item>
+        <item name="android:background">@drawable/bg_chip</item>
+    </style>
+
+    <!-- 鍒嗘鎸夐挳锛氬洓妗ｅ苟鎺掓椂瀛楀啀澶т篃鏀惧緱涓?-->
+    <style name="Widget.Health.Button.Segment" parent="Widget.Health.Button.Outlined">
+        <item name="android:paddingStart">@dimen/space_xs</item>
+        <item name="android:paddingEnd">@dimen/space_xs</item>
+        <item name="android:minWidth">0dp</item>
+    </style>
+</resources>

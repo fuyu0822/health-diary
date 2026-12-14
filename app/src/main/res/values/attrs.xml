@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 整页的渐变底，由主题决定深浅 -->
+    <attr name="pageBackground" format="reference" />
+    <!-- 玻璃卡片的亮边 -->
+    <attr name="glassEdge" format="color" />
+    <!-- 强调色用在文字和描边上时的深一档 -->
+    <attr name="colorPrimaryText" format="color" />
+    <!-- 状态色随深浅模式换，代码里按属性取，不写死 -->
+    <attr name="colorGood" format="color" />
+    <attr name="colorGoodContainer" format="color" />
+    <attr name="colorWarn" format="color" />
+    <attr name="colorWarnContainer" format="color" />
+</resources>

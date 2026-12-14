@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App 里用的图标（欢迎页、开屏）：自带深色圆底，不用系统遮罩 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="@color/icon_night"
+        android:pathData="M54,0 a54,54 0 1,0 0.01,0" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,33 a27,27 0 1,0 0.01,0"
+        android:strokeColor="#26FFC570"
+        android:strokeWidth="1" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,40 a20,20 0 1,0 0.01,0"
+        android:strokeColor="#47FFC570"
+        android:strokeWidth="1" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36.68,50 A20,20 0 0 1 71.32,50"
+        android:strokeColor="#B3FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.4" />
+
+    <path
+        android:fillColor="#33FFC570"
+        android:pathData="M54,47 a13,13 0 1,0 0.01,0" />
+
+    <path
+        android:fillColor="@color/sun_gold"
+        android:pathData="M54,52 a8,8 0 1,0 0.01,0" />
+</vector>
